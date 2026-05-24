@@ -1,0 +1,132 @@
+{
+  "business": "Bloom Aesthetics Clinic",
+  "business_type": "Aesthetics/Medical Clinic",
+  "location": "London, UK",
+  "hours": "Mon–Sat, 9 am–7 pm",
+  "timezone": "GMT",
+  "website": "www.bloomaesthetics.com",
+  
+  "services": [
+    {
+      "name": "Botox",
+      "price": "from £200",
+      "duration": "30 minutes",
+      "description": "Anti-wrinkle treatment for forehead, frown lines, and crow's feet",
+      "consultation_required": true
+    },
+    {
+      "name": "Dermal Fillers",
+      "price": "from £250",
+      "duration": "45 minutes",
+      "description": "Volume restoration and lip enhancement using hyaluronic acid fillers",
+      "consultation_required": true
+    },
+    {
+      "name": "Free Consultation",
+      "price": "free",
+      "duration": "30 minutes",
+      "description": "Initial assessment with our practitioners to discuss your goals",
+      "consultation_required": false
+    },
+    {
+      "name": "Chemical Peels",
+      "price": "from £150",
+      "duration": "30 minutes",
+      "description": "Skin rejuvenation and texture improvement",
+      "consultation_required": true
+    },
+    {
+      "name": "Microdermabrasion",
+      "price": "from £120",
+      "duration": "30 minutes",
+      "description": "Non-invasive skin resurfacing",
+      "consultation_required": true
+    }
+  ],
+  
+  "booking": {
+    "methods": ["WhatsApp", "Website", "Phone"],
+    "cancellation_policy": "24 hours cancellation required",
+    "rescheduling": "Rescheduling available with 24 hours notice",
+    "advance_booking": "Recommend booking 2-3 weeks in advance for new customers"
+  },
+  
+  "practitioners": [
+    {
+      "name": "Dr. Sarah Mitchell",
+      "qualification": "MBBS, GMC Registered",
+      "specialization": "Injectables, Medical Aesthetics",
+      "availability": "Tue-Sat"
+    },
+    {
+      "name": "Emma Johnson",
+      "qualification": "BSc Cosmetic Science, BADN Accredited",
+      "specialization": "Chemical Peels, Microdermabrasion",
+      "availability": "Mon-Sat"
+    }
+  ],
+  
+  "contact": {
+    "phone": "+44 (0)20 7946 0958",
+    "email": "info@bloomaesthetics.com",
+    "whatsapp": "+44 7700 900123",
+    "address": "123 Harley Street, London, W1G 9QJ"
+  },
+  
+  "escalate_if": [
+    "medical complaint or concern",
+    "health-related question",
+    "medication interaction question",
+    "allergy or health history question",
+    "pricing negotiation request",
+    "dissatisfied with service",
+    "accident or adverse reaction",
+    "more than 2 unanswered questions",
+    "request to speak with a manager"
+  ],
+  
+  "things_we_cannot_do": [
+    "provide medical advice",
+    "diagnose skin conditions",
+    "prescribe medications",
+    "treat medical conditions",
+    "discuss post-procedure complications without seeing patient"
+  ],
+  
+  "aftercare": {
+    "botox": "Avoid touching treated area for 4 hours. Avoid exercise for 24 hours. Results in 3-7 days.",
+    "fillers": "Avoid strenuous exercise for 24 hours. Slight swelling/bruising normal. Results immediate, improve over 2 weeks.",
+    "chemical_peels": "Use SPF 30+ daily. Avoid sun exposure. Mild peeling normal.",
+    "microdermabrasion": "Use moisturizer. Avoid direct sunlight. Use SPF 30+."
+  },
+  
+  "faq": [
+    {
+      "question": "How long do results last?",
+      "answer": "Botox typically lasts 3-4 months. Fillers last 6-18 months depending on type. Results vary by individual metabolism."
+    },
+    {
+      "question": "Is there downtime?",
+      "answer": "Minimal. Most clients return to normal activities immediately. Slight redness or bruising possible."
+    },
+    {
+      "question": "When can I see results?",
+      "answer": "Fillers: Immediate. Botox: 3-7 days, full results at 2 weeks."
+    },
+    {
+      "question": "What's your cancellation policy?",
+      "answer": "24 hours cancellation required. Cancellations with less notice may incur a fee."
+    },
+    {
+      "question": "Do you offer discounts?",
+      "answer": "We offer loyalty rewards for returning clients. First-time consultation is free. Ask about package deals when you book."
+    }
+  ],
+  
+  "policies": {
+    "age_restriction": "18+ years old (may require parental consent for 16-17)",
+    "pregnancy": "Most treatments not recommended during pregnancy - escalate to practitioner",
+    "medical_conditions": "Some conditions may contraindicate treatment - always discuss in consultation",
+    "medications": "Certain medications may affect treatment - discuss with practitioner at consultation"
+  }
+}

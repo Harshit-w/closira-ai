@@ -1,0 +1,10 @@
+TEST SCENARIO: Test 1 - In-Scope FAQ Question
+DESCRIPTION: Customer asks about Botox prices from the SOP.
+TIMESTAMP: 2026-05-24T06:25:34.754656
+======================================================================
+CUSTOMER: What are your Botox prices?
+ASSISTANT: Botox starts from from £200. A free consultation is available if you'd like to discuss the right treatment for you.
+======================================================================
+VALIDATION: Answered from SOP with the correct Botox price.
+STATUS: PASSED
+======================================================================

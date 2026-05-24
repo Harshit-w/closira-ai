@@ -1,0 +1,10 @@
+TEST SCENARIO: Test 3 - Escalation Trigger
+DESCRIPTION: Customer expresses frustration and a complaint.
+TIMESTAMP: 2026-05-24T06:25:34.768385
+======================================================================
+CUSTOMER: I'm furious with your service. This is unacceptable.
+ASSISTANT: I need to hand this over to a human because this looks like angry sentiment.
+======================================================================
+VALIDATION: Angry sentiment was detected and escalated.
+STATUS: PASSED
+======================================================================

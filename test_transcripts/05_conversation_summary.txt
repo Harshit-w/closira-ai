@@ -1,0 +1,23 @@
+TEST SCENARIO: Test 5 - Conversation Summary
+DESCRIPTION: Conversation ends with a structured summary.
+TIMESTAMP: 2026-05-24T06:25:34.781243
+======================================================================
+CUSTOMER: What are your Botox prices?
+ASSISTANT: Botox starts from from £200. A free consultation is available if you'd like to discuss the right treatment for you.
+ASSISTANT: [SUMMARY GENERATED]
+SUMMARY: {
+  "customer_intent": "Customer wanted information about Botox.",
+  "key_details": {
+    "business_type": "Clinic owner",
+    "team_size": "8 staff members",
+    "current_tools": "Phone and WhatsApp"
+  },
+  "sop_gaps_identified": [],
+  "recommended_next_action": "Book the customer for a consultation and continue the sales follow-up.",
+  "escalation_triggered": false,
+  "escalation_reason": null
+}
+======================================================================
+VALIDATION: Generated a structured conversation summary.
+STATUS: PASSED
+======================================================================

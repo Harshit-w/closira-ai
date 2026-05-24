@@ -1,0 +1,10 @@
+TEST SCENARIO: Test 2 - Out-of-Scope Question
+DESCRIPTION: Customer asks for advice that is not covered by the SOP.
+TIMESTAMP: 2026-05-24T06:25:34.762705
+======================================================================
+CUSTOMER: Can you recommend a good diet for my skin?
+ASSISTANT: I want to make sure I give you accurate information. That topic is not covered in the SOP, so I need to escalate this to a human team member.
+======================================================================
+VALIDATION: Out-of-scope question was escalated with the correct reason.
+STATUS: PASSED
+======================================================================
